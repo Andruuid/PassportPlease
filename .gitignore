@@ -1,0 +1,33 @@
+# Unity generated files
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/build/
+/Logs/
+/UnityLogs/
+/UserSettings/
+/MemoryCaptures/
+/.utmp/
+
+# Build/test/QA artifacts
+*.apk
+*.aab
+*.symbols.zip
+*.log
+/TestResults*.xml
+/LayoutScreenshots/
+/QA/AndroidArtifacts/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.csproj
+*.sln
+*.user
+*.userprefs
+
+# OS
+.DS_Store
+Thumbs.db

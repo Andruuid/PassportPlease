@@ -1,0 +1,21 @@
+{
+  "name": "GateCheck.Tests.PlayMode",
+  "rootNamespace": "GateCheck.Tests",
+  "references": [
+    "GateCheck.Core",
+    "GateCheck.Runtime",
+    "Unity.ugui"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "noEngineReferences": false
+}
